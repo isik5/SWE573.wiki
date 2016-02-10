@@ -47,7 +47,7 @@ Table of Contents
 3. Terminology
 4. Annotation Protocol
 4.1 Annotation Containers
-4.1.1 HTTP Requirements
+# 4.1.1 HTTP Requirements
 4.1.2 Container Retrieval Requirements
 4.1.2.1 Large Containers
 4.1.3 Discovery of Annotation Containers
