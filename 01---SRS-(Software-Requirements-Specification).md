@@ -23,7 +23,7 @@ Joining Boun Food Coop shall be user friendly and secure. There are 2 kind of me
 * Customer Members must able to rate item quality on a 5 star scale.
 * Customer Members have lots of duties, as in helping to identify producers, selling / packaging / stocking items.
 * Customer Members should be able to go to the system, see what work volunteers are needed for and be able to
-  volunteer for that work.
+  volunteer for that work. The description, deadline, and status of the work should be visible.
 * Customer Members must be able to see the producers, items and their properties, the items they bought, and
 announcement
 
@@ -42,6 +42,7 @@ announcement
 * An image of the item can be uploaded to the store for customers to see.
 
 ### 2.3 Schedule
+
 The admin page lets an administrator create new ordering cycles by specifying a start date and time, shopping start, shopping end and delivery day.
 
 * Start signifies the start of the shopping session.
@@ -57,4 +58,18 @@ The admin page lets an administrator create new ordering cycles by specifying a 
 
 *  Producer Members set their own prices, units and quantity available.
 
-### 2.5 Managing Inventory
+### 2.6 Managing Inventory
+
+A producer member can see the details of each order have been made and products they've sold in the store.
+
+* The system must track the stock and sales, in order to know what items remain.
+* The system can also track the most popular product, most frequent customer or the customer member who spent the most.
+* A reporting system must show graphs associated with sales, items over a user defined time range.
+
+### 2.7 Admin Panel
+
+* Admin must manage users and their permissions. 
+* Admin must reset the password for a user when needed.
+* Admin must create and edit Shopping Sessions.
+* Admin can see all the orders of a shopping session.
+* Admin can see all the invoices . 
