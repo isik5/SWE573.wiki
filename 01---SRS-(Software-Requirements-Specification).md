@@ -39,5 +39,22 @@ announcement
 * Items sold may be based on weight, size, or quantity.
 * Each item has a description that gives information about the item, its size, its price, category, and producer. 
 * Each item gives information about how it was produced, such as organic, free range.
+* An image of the item can be uploaded to the store for customers to see.
 
 ### 2.3 Schedule
+The admin page lets an administrator create new ordering cycles by specifying a start date and time, shopping start, shopping end and delivery day.
+
+* Start signifies the start of the shopping session.
+* Shopping Start and Shopping End control when a user can and cannot shop for that shopping session. Adding items to the shopping cart outside of the shopping start and shopping end date range is forbidden.
+* Delivery Day is when producers bring all their goods to a central location for customers to pick up or be sent out to customers who live in a different city.
+
+### 2.4 Shopping Cart
+
+* A one-click add-to-cart system will be used.
+* Customer Members can change the quantity they wish to purchase or delete the product from their cart so that the price can be computed.
+
+### 2.5 Selling Products
+
+*  Producer Members set their own prices, units and quantity available.
+
+### 2.5 Managing Inventory
