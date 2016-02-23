@@ -73,3 +73,7 @@ A producer member can see the details of each order have been made and products 
 * Admin must create and edit Shopping Sessions.
 * Admin can see all the orders of a shopping session.
 * Admin can see all the invoices . 
+
+### 2.8 About
+
+* There must be a place that describes the cooperative (About Us).
